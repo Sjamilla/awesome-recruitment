@@ -114,6 +114,7 @@ The rest is pretty cool too, but these deserve a special place :)
 - [Big list of Online Recruiting Communities](https://www.recruitingbrainfood.com/big-list-of-online-recruiter-communities) - By Hung Lee. 
 - [SSaR](https://start.me/p/GE7Ebm/ssar) - Huge Tools list by Dean Da Costa.
 - [CSE Utopia](https://start.me/p/EL84Km/cse-utopia) - Amazing list of public CSEs by Dean Da Costa.
+- [Awesome Direct Career Portals (559+ Verified Employers)](https://github.com/Tivrin/awesome-direct-career-portals) - Daily auto-updated directory of 559+ global, remote, Gulf & APAC employers' direct Workday, Greenhouse, Lever, Ashby & custom career portals with live open role counts.
 
 ## 🛠️ Tools (Not recruitment specific)
 
