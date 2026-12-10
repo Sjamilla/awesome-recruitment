@@ -324,6 +324,7 @@ The rest is pretty cool too, but these deserve a special place :)
 - [Kendo](https://kendoemailapp.com/)
 - [Signal Hire](https://www.signalhire.com/) 
 - [RocketReach](https://rocketreach.co/) - 💰
+- [FairValid](https://fairvalid.com/) - Find verified work email contacts by role, company or location, or verify existing addresses; account required with 300 shared free monthly credits.
 
 #### 🐿 Scraping
  - [Data Scraper](https://chrome.google.com/webstore/detail/nndknepjnldbdbepjfgmncbggmopgden) - Easy Web Scraping.
