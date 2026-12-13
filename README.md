@@ -309,6 +309,8 @@ The rest is pretty cool too, but these deserve a special place :)
 - [Balazs Boolean Builder](https://bit.ly/balazs_boolean) - Fantastic Boolean String builder by Balazs Paroczay for the Free version of LinkedIN, read more about it [here](https://www.sourcecon.com/new-and-free-boolean-builder-if-you-dont-have-lir/). 
 
 
+- [UserSearch](https://usersearch.com/) - Research public account leads by username, email or phone, with premium OSINT data from multiple providers in one platform; some username checks need no account, while full access requires an account and premium data is paid.
+
 #### :phone: Contact info
 - [Lusha](https://chrome.google.com/webstore/detail/mcebeofpilippmndlpcghpmghcljajna) 
 - [Contact Out](https://chrome.google.com/webstore/detail/jjdemeiffadmmjhkbbpglgnlgeafomjo)
