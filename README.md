@@ -357,7 +357,6 @@ The rest is pretty cool too, but these deserve a special place :)
 - [TapRecruit](https://taprecruit.co/) - 💰 Smart Job Description Editor. 
 - [Adaface Job Description Generator](https://www.adaface.com/job-description-generator) - Free templates to easily create, edit, publish and share job descriptions for popular roles in tech.
 - [Inclusiveness Check](https://inclusiveness-check.herokuapp.com/) - Analyse your job description for inclusive language and fixed vs growth mindset language 
-- [Cotton](https://www.heycotton.app/for/recruiters) - Screens applicants against the role, looks up candidates and drafts messages; you press Send.
 
 #### 🛠️ Reference Checking Tools
 - [Zinc - Reference Generator](https://zinc.work/reference-generator) - Free Culture-fit reference question generator.
@@ -392,7 +391,8 @@ The rest is pretty cool too, but these deserve a special place :)
  - [List of programming slack communities](https://slofile.com/category/Programming) 
   - [List of Slack Communities](https://airtable.com/universe/expRhUQt5YsHhMdhO/the-full-list-of-slack-communities?explore=true)
  - [CV Timeline](https://www.cvtimeline.com/)
- - [Jobboard Finder](https://www.jobboardfinder.com/search) - A search engine to find jobboards. 
+ - [Jobboard Finder](https://www.jobboardfinder.com/search) - A search engine to find jobboards.
+   [Cotton](https://www.heycotton.app/for/recruiters) - Screens applicants against the role, looks up candidates and drafts messages; you press Send.
 
 
 ## 🔎 Search Engines
