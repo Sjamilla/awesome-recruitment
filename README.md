@@ -356,7 +356,7 @@ The rest is pretty cool too, but these deserve a special place :)
 - [BeApplied](https://textanalysis.beapplied.com) - Job Description Text analysis. 
 - [TapRecruit](https://taprecruit.co/) - 💰 Smart Job Description Editor. 
 - [Adaface Job Description Generator](https://www.adaface.com/job-description-generator) - Free templates to easily create, edit, publish and share job descriptions for popular roles in tech.
-- [Inclusiveness Check](https://inclusiveness-check.herokuapp.com/) - Analyse your job description for inclusive language and fixed vs growth mindset language
+- [Inclusiveness Check](https://inclusiveness-check.herokuapp.com/) - Analyse your job description for inclusive language and fixed vs growth mindset language 
 - [Cotton](https://www.heycotton.app/for/recruiters) - Screens applicants against the role, looks up candidates and drafts messages; you press Send.
 
 #### 🛠️ Reference Checking Tools
