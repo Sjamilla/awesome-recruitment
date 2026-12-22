@@ -391,8 +391,8 @@ The rest is pretty cool too, but these deserve a special place :)
  - [List of programming slack communities](https://slofile.com/category/Programming) 
   - [List of Slack Communities](https://airtable.com/universe/expRhUQt5YsHhMdhO/the-full-list-of-slack-communities?explore=true)
  - [CV Timeline](https://www.cvtimeline.com/)
- - [Jobboard Finder](https://www.jobboardfinder.com/search) - A search engine to find jobboards.
-   [Cotton](https://www.heycotton.app/for/recruiters) - Screens applicants against the role, looks up candidates and drafts messages; you press Send.
+ - [Jobboard Finder](https://www.jobboardfinder.com/search) - A search engine to find jobboards. 
+    -tton](https://www.heycotton.app/for/recruiters) - Screens applicants against the role, looks up candidates and drafts messages; you press Send.
 
 
 ## 🔎 Search Engines
